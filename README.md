@@ -346,12 +346,9 @@ The app uses Electron security-focused defaults, including:
 
 ### Dependency Security
 
-Version `0.4.50` includes a dependency maintenance pass that resolves the current `npm audit` findings without forcing breaking package downgrades.
+Version `1.6.80` updates Electron to `45.6.1` and refreshes the build and lint tools.
 
-The lockfile is expected to report:
-
-- `npm audit`: `found 0 vulnerabilities`
-- `npm outdated`: no package output
+The full `npm audit` reports findings in the development dependency tree. `npm audit --omit=dev` reports zero findings for the production npm dependency tree.
 
 ## Accessibility
 
@@ -409,7 +406,7 @@ This project is feature-rich and locally functional, but public production relea
 - release signing and packaging review
 - continued keyboard detection stabilization across more setups
 
-Current documented release version: `0.4.50`.
+Current documented release version: `1.6.80`.
 
 ## License
 

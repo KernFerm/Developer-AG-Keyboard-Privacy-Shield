@@ -8,8 +8,8 @@ Only the current public release version is supported for security fixes.
 
 | Version | Supported |
 | --- | --- |
-| 0.4.50 | Yes |
-| 0.3.0 and earlier | No |
+| 1.6.80 | Yes |
+| Earlier releases | No |
 | Unreleased local builds | No |
 | Modified forks | No |
 
@@ -54,19 +54,21 @@ It should not include:
 
 ## Dependency Security Baseline
 
-The `0.4.50` release includes dependency updates and overrides for the current npm advisory set, including the `brace-expansion` and `sprintf-js` dependency chains.
+Version `1.6.80` updates Electron and the development tooling. The full npm audit reports findings in the development dependency tree, which includes Electron. The audit with dev dependencies omitted covers only the production npm dependency tree.
 
 Before publishing a release, run:
 
 ```powershell
 npm audit
+npm audit --omit=dev
 npm outdated
 npm test
 ```
 
 Expected results:
 
-- `npm audit` reports `found 0 vulnerabilities`
+- Review findings from the full `npm audit`, including advisories affecting Electron.
+- `npm audit --omit=dev` reports zero findings.
 - `npm outdated` prints no package table
 - the local automated test suite passes
 

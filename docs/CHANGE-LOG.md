@@ -1,6 +1,10 @@
 # Developer Anti Ghosting Keyboard Privacy Shield
 ## Change Log
 
+## v1.6.80 - 2026-12-05
+
+- Updated Electron and the build and lint dependencies. See the [root changelog](../CHANGE-LOG.md#v1680---2026-12-05) for exact versions and release details.
+
 ## v0.2.5 - 2026-06-25
 
 - Fixed the in-app support issue link so it opens the current GitHub issues page for `Developer-AG-Keyboard-Privacy-Shield` instead of the old `DAGKPS` path.

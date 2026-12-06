@@ -1,5 +1,10 @@
 # Change Log
 
+## v1.6.80 - 2026-12-05
+
+- Updated Electron to `45.6.1`, electron-builder to `26.18.0`, ESLint to `10.16.0`, globals to `17.15.0`, and javascript-obfuscator to `5.11.0`.
+- Aligned the package metadata, release documentation, and security policy with version `1.6.80`.
+
 ## v0.4.50 - 2026-10-07
 
 - Updated npm dependencies and lockfile metadata for the `0.4.50` maintenance release.
